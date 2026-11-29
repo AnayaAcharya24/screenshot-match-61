@@ -290,7 +290,7 @@ function RegisterPage() {
                   <legend className="font-display text-2xl text-ink sm:text-[1.75rem]">
                     3. Project Information
                   </legend>
-                  <div className="grid gap-x-6 gap-y-4 md:grid-cols-2">
+                  <div className="grid grid-cols-1 items-start gap-x-6 gap-y-5 md:grid-cols-2">
                     <Field id="project-title" label="Project Title *" error={errors["project.title"]}>
                       <input
                         id="project-title"
@@ -302,23 +302,11 @@ function RegisterPage() {
                         required
                       />
                     </Field>
-                    <Field id="project-description" label="Project Description *" error={errors["project.description"]}>
-                      <textarea
-                        id="project-description"
-                        rows={3}
-                        className={inputCls}
-                        placeholder="What does it do? How does it work?"
-                        value={project.description}
-                        onChange={(e) => setProject({ ...project, description: e.target.value })}
-                        aria-invalid={Boolean(errors["project.description"])}
-                        required
-                      />
-                    </Field>
                     <Field id="project-problem" label="Problem Statement *" error={errors["project.problem"]}>
                       <textarea
                         id="project-problem"
-                        rows={3}
-                        className={inputCls}
+                        rows={4}
+                        className={`${inputCls} min-h-28 resize-y`}
                         placeholder="What problem does this solve, and for whom?"
                         value={project.problem}
                         onChange={(e) => setProject({ ...project, problem: e.target.value })}
@@ -326,11 +314,23 @@ function RegisterPage() {
                         required
                       />
                     </Field>
+                    <Field id="project-description" label="Project Description *" error={errors["project.description"]}>
+                      <textarea
+                        id="project-description"
+                        rows={4}
+                        className={`${inputCls} min-h-28 resize-y`}
+                        placeholder="What does it do? How does it work?"
+                        value={project.description}
+                        onChange={(e) => setProject({ ...project, description: e.target.value })}
+                        aria-invalid={Boolean(errors["project.description"])}
+                        required
+                      />
+                    </Field>
                     <Field id="project-innovation" label="Innovation & Uniqueness *" error={errors["project.innovation"]}>
                       <textarea
                         id="project-innovation"
-                        rows={3}
-                        className={inputCls}
+                        rows={4}
+                        className={`${inputCls} min-h-28 resize-y`}
                         placeholder="What makes this different from what already exists?"
                         value={project.innovation}
                         onChange={(e) => setProject({ ...project, innovation: e.target.value })}
@@ -338,9 +338,6 @@ function RegisterPage() {
                         required
                       />
                     </Field>
-                  </div>
-
-                  <div className="grid gap-x-6 gap-y-4 md:grid-cols-3">
                     <Field id="project-technology" label="Technology Used *" error={errors["project.technology"]}>
                       <input
                         id="project-technology"
@@ -367,7 +364,7 @@ function RegisterPage() {
                         ))}
                       </select>
                     </Field>
-                    <Field id="project-demo" label="Project Demonstration Link (optional)" error={errors["project.demo"]}>
+                    <Field id="project-demo" label="Project Demonstration Link (optional)" error={errors["project.demo"]} className="md:col-span-2">
                       <input
                         id="project-demo"
                         type="url"

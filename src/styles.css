@@ -176,3 +176,7 @@
 .leaf { transform-style: preserve-3d; transform-origin: left center; will-change: transform; }
 .leaf-face { backface-visibility: hidden; }
 .leaf-back { transform: rotateY(180deg); }
+
+/* Hide the page scrollbar while keeping scrolling */
+html, body { scrollbar-width: none; -ms-overflow-style: none; }
+html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; width: 0; height: 0; }
