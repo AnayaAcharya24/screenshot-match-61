@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795864136998,
+      "tag": "0000_appathon_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795866854082,
+      "tag": "0001_appathon_core_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795959881932,
+      "tag": "0002_add_registration_eligibility_and_consent_fields",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1795960890371,
+      "tag": "0003_appathon_core_schema",
+      "breakpoints": true
+    }
+  ]
+}
