@@ -291,7 +291,7 @@ function RegisterPage() {
                     3. Project Information
                   </legend>
                   <div className="grid grid-cols-1 items-start gap-x-6 gap-y-5 md:grid-cols-2">
-                    <Field id="project-title" label="Project Title *" error={errors["project.title"]}>
+                    <Field id="project-title" label="Project Title *" error={errors["project.title"]} className="md:col-span-2">
                       <input
                         id="project-title"
                         className={inputCls}
@@ -306,7 +306,7 @@ function RegisterPage() {
                       <textarea
                         id="project-problem"
                         rows={4}
-                        className={`${inputCls} min-h-28 resize-y`}
+                        className={`${inputCls} h-32 resize-none`}
                         placeholder="What problem does this solve, and for whom?"
                         value={project.problem}
                         onChange={(e) => setProject({ ...project, problem: e.target.value })}
@@ -318,7 +318,7 @@ function RegisterPage() {
                       <textarea
                         id="project-description"
                         rows={4}
-                        className={`${inputCls} min-h-28 resize-y`}
+                        className={`${inputCls} h-32 resize-none`}
                         placeholder="What does it do? How does it work?"
                         value={project.description}
                         onChange={(e) => setProject({ ...project, description: e.target.value })}
@@ -326,11 +326,11 @@ function RegisterPage() {
                         required
                       />
                     </Field>
-                    <Field id="project-innovation" label="Innovation & Uniqueness *" error={errors["project.innovation"]}>
+                    <Field id="project-innovation" label="Innovation & Uniqueness *" error={errors["project.innovation"]} className="md:col-span-2">
                       <textarea
                         id="project-innovation"
                         rows={4}
-                        className={`${inputCls} min-h-28 resize-y`}
+                        className={`${inputCls} h-32 resize-none`}
                         placeholder="What makes this different from what already exists?"
                         value={project.innovation}
                         onChange={(e) => setProject({ ...project, innovation: e.target.value })}
